@@ -9,6 +9,12 @@ Ward-Beck Systems M460T, 1974|7. Wiki page: [M460T on WBSps.ca](https://wardbeck
 | [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 1 |
 | [OCR/](OCR/) | the note of every file: date, origin, title block, OCR text | 4 |
 
+<!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
+
+**Rumblings from the factory:** [12 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
+<!-- /module data -->
+
 ## Pinouts
 
 _Pinouts: the RTO-144 edge connector (connection sheets, connector layouts and rear views, strapping), and the pinout / connections drawings made from them. The module root `RTO.json` lists every contact._
